@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Tokyo Javelin Mystery — Why Neeraj Chopra Thrives Anywhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Top Reading Progress Bar -->
+  <div class="read-progress" id="readProgress"></div>
+
+  <!-- Editorial Masthead -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-brand">
+        <span class="brand-dot"></span>
+        <span>JAVELIN PHYSICS · INTERACTIVE ESSAY</span>
+      </div>
+      <nav class="masthead-nav">
+        <a href="#intro-question">1. The Question</a>
+        <a href="#force-phases">2. How Force Moves</a>
+        <a href="#stage">3. Interactive Thrower</a>
+        <a href="#neeraj-vs-vetter">4. Neeraj vs. Vetter</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section: Spoiler-Free Personal Opening Hook -->
+  <section class="hero" id="intro-question">
+    <div class="hero-inner">
+      <p class="hero-kicker">TOKYO OLYMPICS · MEN'S JAVELIN FINAL · AUGUST 7, 2021</p>
+      <h1 class="hero-title">
+        Why Neeraj Chopra Won Tokyo Gold —
+        <span class="gold-accent">While the 97-Meter Favorite Finished Ninth</span>
+      </h1>
+      <p class="hero-dek">
+        I kept wondering about something from the 2021 Tokyo Olympics: <strong>how does Neeraj Chopra keep delivering his best in almost any condition</strong>—while Johannes Vetter, easily the best thrower entering the competition, couldn't even make the top eight?
+      </p>
+      <p class="hero-dek hero-dek-follow">
+        So I started researching the biomechanics behind both of their throws. It turns out the answer isn't about nerves or arm strength—it's hidden inside the chain reaction of a javelin throw itself. Even if you've never watched javelin before, let's trace how force moves through the body from the first stride to launch.
+      </p>
+
+      <!-- Clean Contrast Strip (No Spoilers, No Abbreviations) -->
+      <div class="contrast-strip">
+        <div class="contrast-card vetter-card">
+          <div class="card-tag">FAVORITE ENTERING TOKYO</div>
+          <div class="card-name">Johannes Vetter <span class="country">Germany</span></div>
+          <div class="card-stats">
+            <div>
+              <span class="stat-num">97.76 meters</span>
+              <span class="stat-label">Personal Best (2nd Longest Ever)</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div>
+              <span class="stat-num crimson">82.52 meters</span>
+              <span class="stat-label">Tokyo Final (9th · Missed Final Cut)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contrast-vs">VS</div>
+
+        <div class="contrast-card neeraj-card">
+          <div class="card-tag gold">OLYMPIC GOLD MEDALIST</div>
+          <div class="card-name">Neeraj Chopra <span class="country">India</span></div>
+          <div class="card-stats">
+            <div>
+              <span class="stat-num">87.03 meters</span>
+              <span class="stat-label">First Attempt Opener</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div>
+              <span class="stat-num gold">87.58 meters</span>
+              <span class="stat-label">Second Attempt · Olympic Gold</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-cta-row">
+        <a href="#force-phases" class="btn-primary">Follow How a Javelin Throw Works ↓</a>
+        <a href="#stage" class="btn-outline">Jump to Interactive Thrower</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 1: STEP-BY-STEP HOW FORCE MOVES FROM PHASE 1 TO PHASE 6
+       (Car-Braking Analogy Lives Exclusively Inside Phase 5!)
+       ====================================================================== -->
+  <section class="essay-band alt-band" id="force-phases">
+    <div class="essay-container">
+      <div class="chapter-num">01 · HOW JAVELIN WORKS (EVEN IF YOU'RE TOTALLY NEW)</div>
+      <h2 class="section-heading">How Force Moves Through the Body: Phase 1 to Launch</h2>
+      <p class="lead-copy">
+        If you stand still and throw an 800-gram spear using just your arm, it will barely travel 35 or 40 meters.
+        Yet Olympic throwers launch it nearly the length of a football field at over <strong>105 kilometers per hour</strong>.
+      </p>
+      <p class="lead-copy">
+        How? A javelin throw is a <strong>six-phase energy relay</strong>. Every phase builds force and hands it cleanly to the next phase—until all that momentum snaps into the spear at the very last split-second.
+      </p>
+
+      <!-- 6-Phase Vertical Force Relay Cards -->
+      <div class="relay-stack">
+
+        <!-- Phase 1 -->
+        <div class="relay-card">
+          <div class="relay-badge">PHASE 1</div>
+          <div class="relay-content">
+            <div class="relay-head">
+              <h3>The Run-Up: Building Forward Speed</h3>
+              <button class="jump-btn" data-jump-phase-id="1">Animate Phase 1 in Thrower ↓</button>
+            </div>
+            <p class="relay-analogy">
+              <strong>Everyday Example:</strong> Getting a running start before leaping across a wide puddle—the faster you move before takeoff, the more energy you carry into the jump.
+            </p>
+            <p>
+              The thrower accelerates smoothly down the runway up to about <strong>27 to 30 kilometers per hour</strong> while carrying the javelin steady above their shoulder.
+              Notice they do not sprint wildly at top 100-meter speed—they need controlled speed so their feet can land cleanly later.
+            </p>
+            <div class="force-handoff">
+              <span class="handoff-label">WHERE FORCE GOES NEXT:</span>
+              <span>Feet pushing against the ground create <strong>forward body speed</strong> → carried straight into Phase 2.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="relay-card">
+          <div class="relay-badge">PHASE 2</div>
+          <div class="relay-content">
+            <div class="relay-head">
+              <h3>Pulling the Spear Back: Creating Room to Push</h3>
+              <button class="jump-btn" data-jump-phase-id="2">Animate Phase 2 in Thrower ↓</button>
+            </div>
+            <p class="relay-analogy">
+              <strong>Everyday Example:</strong> Pulling a slingshot rubber band all the way back instead of halfway—more distance to push means a much faster shot.
+            </p>
+            <p>
+              While still running forward, the athlete turns their chest sideways to the field and stretches their throwing arm completely straight behind them.
+              Pulling the javelin far behind adds over <strong>two full meters of extra acceleration path</strong> before the spear leaves their hand.
+            </p>
+            <div class="force-handoff">
+              <span class="handoff-label">WHERE FORCE GOES NEXT:</span>
+              <span>Forward running speed + a <strong>long pulling path</strong> → handed off to Phase 3.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 3 -->
+        <div class="relay-card">
+          <div class="relay-badge">PHASE 3</div>
+          <div class="relay-content">
+            <div class="relay-head">
+              <h3>Sideways Crossovers: Getting the Legs Ahead</h3>
+              <button class="jump-btn" data-jump-phase-id="3">Animate Phase 3 in Thrower ↓</button>
+            </div>
+            <p class="relay-analogy">
+              <strong>Everyday Example:</strong> Skipping sideways quickly while leaning slightly back—your feet race ahead of your shoulders without losing forward speed.
+            </p>
+            <p>
+              To stay fast while turned sideways, the athlete switches into rhythmic "crossover" bounds—driving their right leg swiftly across in front of their left leg.
+              This keeps their lower body racing ahead while their upper body and spear stay leaned back, primed to unload.
+            </p>
+            <div class="force-handoff">
+              <span class="handoff-label">WHERE FORCE GOES NEXT:</span>
+              <span>Low, fast sideways momentum with <strong>hips ahead of shoulders</strong> → launches straight into Phase 4.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 4 -->
+        <div class="relay-card highlight-cyan">
+          <div class="relay-badge cyan">PHASE 4</div>
+          <div class="relay-content">
+            <div class="relay-head">
+              <h3>The Back Leg Drive: Twisting Like a Drawn Bow</h3>
+              <button class="jump-btn" data-jump-phase-id="4">Animate Phase 4 in Thrower ↓</button>
+            </div>
+            <p class="relay-analogy">
+              <strong>Everyday Example:</strong> Watch a cricket batter or baseball hitter swing—their hips twist forward <em>before</em> the bat moves, stretching their stomach and back like a coiled spring.
+            </p>
+            <p>
+              Now the actual delivery begins. The <strong>back leg</strong> (right leg for a right-handed thrower) lands first and actively shoves the right hip forward and around to face the field—<em>while the throwing shoulder and arm remain pinned far behind</em>.
+              That twist stretches the core, back, and chest muscles tightly like a <strong>drawn bow</strong>.
+            </p>
+            <div class="force-handoff">
+              <span class="handoff-label">WHERE FORCE GOES NEXT:</span>
+              <span>Back leg shoves the hips forward, loading <strong>coiled elastic tension</strong> across the torso → delivered into Phase 5.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 5: Front Block Leg & Whip Launch + INTERACTIVE CAR ANALOGY! -->
+        <div class="relay-card highlight-gold phase-five-card" id="phase-five">
+          <div class="relay-badge gold">PHASE 5</div>
+          <div class="relay-content">
+            <div class="relay-head">
+              <h3>The Front "Block" Leg &amp; Whip Launch: Stopping Hard Creates Speed</h3>
+              <button class="jump-btn" data-jump-phase-id="5">Animate Phase 5 in Thrower ↓</button>
+            </div>
+            <p>
+              Here is the single most surprising physics secret in javelin—and the exact key to our Tokyo 2021 mystery.
+              A split-second after the back leg pushes, the <strong>front leg</strong> (left leg) stabs down almost straight ahead of the body, taking <strong>6 to 8 times the athlete's own body weight</strong>.
+            </p>
+            <p>
+              Why slam the brakes right before throwing? Imagine driving a car at <strong>27 kilometers per hour</strong> with a ball sitting loosely on the roof.
+              When the tires lock cleanly on solid asphalt, the car stops dead—and the ball shoots forward off the roof like a catapult.
+              <strong>Now try braking on a slippery surface instead:</strong>
+            </p>
+
+            <!-- Interactive Car-Braking Widget Embedded Directly Inside Phase 5 -->
+            <div class="car-widget">
+              <div class="car-topbar">
+                <div class="control-group">
+                  <span class="control-label">TEST ROAD SURFACE</span>
+                  <div class="segmented" role="group" aria-label="Car Braking Road Surface">
+                    <button class="seg-btn active" id="btnCarFirm">
+                      <span class="dot gold-dot"></span> Solid Asphalt <small>Like a Firm Front Leg</small>
+                    </button>
+                    <button class="seg-btn" id="btnCarSlip">
+                      <span class="dot red-dot"></span> Slippery Surface <small>Like a Slipping Foot</small>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="car-actions">
+                  <button class="play-btn" id="btnCarPlay">
+                    <span id="carPlayIcon">▶</span>
+                    <span id="carPlayLabel">Watch Brake</span>
+                  </button>
+                  <button class="icon-btn" id="btnCarReset" title="Reset Car" aria-label="Reset Car">↺</button>
+                </div>
+              </div>
+
+              <!-- Animated Car SVG -->
+              <div class="car-stage">
+                <svg id="carAnalogySvg" viewBox="0 0 920 265" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Interactive car braking analogy showing how sudden stopping catapults momentum forward"></svg>
+              </div>
+
+              <!-- Scrubber & Plain-English Takeaway -->
+              <div class="car-controls-bar">
+                <div class="car-scrub-row">
+                  <span class="scrub-end-label">Driving Forward</span>
+                  <input type="range" id="carSlider" min="0" max="1000" value="620" class="timeline-slider" aria-label="Car Braking Timeline" />
+                  <span class="scrub-end-label">Catapult Launch</span>
+                </div>
+                <p class="car-caption" id="carCaption">
+                  <strong>Solid Asphalt:</strong> The tires lock cleanly at the brake line. Because the car stops abruptly, forward momentum shoots straight into the ball—launching it far ahead.
+                </p>
+              </div>
+
+              <!-- Direct Mapping: Car -> Javelin -->
+              <div class="analogy-map">
+                <div class="map-step">
+                  <span class="map-icon">🚗</span>
+                  <div>
+                    <strong>Car Driving Forward</strong>
+                    <span>= The athlete's run-up speed (about 27 km/h)</span>
+                  </div>
+                </div>
+                <div class="map-arrow">→</div>
+                <div class="map-step">
+                  <span class="map-icon">🛑</span>
+                  <div>
+                    <strong>Tires Locking on Asphalt</strong>
+                    <span>= The front "block" leg slamming straight into the track</span>
+                  </div>
+                </div>
+                <div class="map-arrow">→</div>
+                <div class="map-step">
+                  <span class="map-icon">🚀</span>
+                  <div>
+                    <strong>Ball Shooting Off the Roof</strong>
+                    <span>= The upper body &amp; arm whipping the spear past 105 km/h</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="phase-five-whip">
+              Once that front block leg freezes the lower body, all of that upward braking shock fires through the skeleton like <strong>cracking a bullwhip</strong> in just <strong>0.15 seconds</strong>:
+              <strong>Hips stop → Chest snaps forward → Shoulder brakes → High elbow leads → Forearm and hand catapult the javelin</strong> from 27 km/h to <strong>over 105 kilometers per hour</strong>!
+            </p>
+            <div class="force-handoff">
+              <span class="handoff-label">WHERE FORCE GOES NEXT:</span>
+              <span>Sudden braking + whip recoil transfers nearly all stored body energy into the <strong>flying javelin</strong> → leaving only leftover momentum for Phase 6.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 6 -->
+        <div class="relay-card">
+          <div class="relay-badge">PHASE 6</div>
+          <div class="relay-content">
+            <div class="relay-head">
+              <h3>Follow-Through &amp; Recovery: Stopping Behind the Foul Line</h3>
+              <button class="jump-btn" data-jump-phase-id="6">Animate Phase 6 in Thrower ↓</button>
+            </div>
+            <p class="relay-analogy">
+              <strong>Everyday Example:</strong> Catching your balance before stepping over a bowling foul line—cross the white line, and even a world-record throw counts for zero.
+            </p>
+            <p>
+              Once the javelin leaves the fingertips, the athlete still has forward speed to absorb before the white foul line.
+              Some athletes hop upright to brake; Neeraj Chopra famously dives forward onto his chest and hands right before the line to squeeze every last millimeter out of the runway.
+            </p>
+            <div class="force-handoff">
+              <span class="handoff-label">RESULT:</span>
+              <span>Clean stop behind the foul line while the spear climbs cleanly through the air.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 2: INTERACTIVE JAVELIN THROW LAB (ZERO ABBREVIATIONS!)
+       ====================================================================== -->
+  <section class="workbench-section" id="stage">
+    <div class="workbench-intro">
+      <div class="chapter-num">02 · INTERACTIVE THROW LAB</div>
+      <h2 class="section-heading">Scrub Through All Six Phases Yourself</h2>
+      <p class="lead-copy">
+        Drag the timeline slider left and right to watch how the <strong>back leg pushes</strong>, how the <strong>front block leg brakes</strong>, and how speed cascades into the spear.
+        Then switch between <strong>Neeraj Chopra</strong> and <strong>Johannes Vetter</strong> on the <strong>Tokyo 2021 Track</strong> to see what happened on that Olympic night.
+      </p>
+    </div>
+
+    <div class="workbench-shell">
+
+      <!-- Control Header: Plain-English Athlete & Track Surface Toggles -->
+      <div class="workbench-topbar">
+        <div class="control-group">
+          <span class="control-label">CHOOSE THROWER STYLE</span>
+          <div class="segmented" role="group" aria-label="Choose Thrower Style">
+            <button class="seg-btn active" data-athlete="neeraj" id="btnAthleteNeeraj">
+              <span class="dot gold-dot"></span> Neeraj Chopra <small>Elastic Bow Style</small>
+            </button>
+            <button class="seg-btn" data-athlete="vetter" id="btnAthleteVetter">
+              <span class="dot cyan-dot"></span> Johannes Vetter <small>Hard-Stop Power Style</small>
+            </button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label">CHOOSE RUNWAY SURFACE</span>
+          <div class="segmented" role="group" aria-label="Choose Runway Surface">
+            <button class="seg-btn" data-surface="firm" id="btnSurfaceFirm">
+              Firm Track <small>Solid Grip</small>
+            </button>
+            <button class="seg-btn active" data-surface="tokyo" id="btnSurfaceTokyo">
+              Tokyo 2021 Track <small>Soft / Bouncy Rubber</small>
+            </button>
+          </div>
+        </div>
+
+        <div class="control-group grip-group">
+          <div class="grip-header">
+            <span class="control-label">TRACK GRIP LEVEL</span>
+            <span class="grip-value" id="gripValueLabel">72% Grip</span>
+          </div>
+          <input type="range" id="gripSlider" min="45" max="100" value="72" class="mini-slider" aria-label="Track Grip Level" />
+        </div>
+      </div>
+
+      <!-- Stage Frame -->
+      <div class="stage-frame" id="stageFrame">
+        <!-- Top-Left Phase Guide (Zero Abbreviations) -->
+        <div class="phase-hud">
+          <div class="phase-badge-row">
+            <span class="phase-pill" id="phasePill">Phase 5 of 6 · Block &amp; Whip Launch</span>
+            <span class="time-pill" id="timePill">0.08 seconds before launch</span>
+          </div>
+          <h3 class="phase-heading" id="phaseHeading">Front Leg Brakes &amp; Human Whip Launches</h3>
+          <p class="phase-desc" id="phaseDesc">
+            Just like car tires locking on solid asphalt, the front leg braces straight—halting forward motion so speed catapults up the spine and arm.
+          </p>
+        </div>
+
+        <!-- Top-Right Live Telemetry HUD (Spelled Out Clearly) -->
+        <div class="telemetry-hud">
+          <div class="tele-item">
+            <span class="tele-label">JAVELIN SPEED</span>
+            <span class="tele-val cyan" id="teleJavSpeed">46.0 <small>km/h</small></span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label">FRONT LEG BRAKE</span>
+            <span class="tele-val" id="teleBlockGrf">6.4× <small>Body Weight</small></span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label">SPEED TRANSFERRED</span>
+            <span class="tele-val gold" id="teleTransfer">94<small>%</small></span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label">FRONT FOOT SLIDE</span>
+            <span class="tele-val" id="teleSlip">0.3 <small>centimeters</small></span>
+          </div>
+          <div class="tele-item tele-highlight">
+            <span class="tele-label">PROJECTED THROW</span>
+            <span class="tele-val gold" id="teleDistance">88.7 <small>meters</small></span>
+          </div>
+        </div>
+
+        <!-- Main High-DPI SVG Stage -->
+        <svg id="biomechSvg" viewBox="0 0 960 440" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated biomechanical javelin thrower">
+          <defs>
+            <filter id="glowCyan" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <filter id="glowGold" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="5.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <filter id="glowRed" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="6" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+
+            <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0D1320" />
+              <stop offset="78%" stop-color="#0A0F1A" />
+              <stop offset="100%" stop-color="#070A12" />
+            </linearGradient>
+
+            <linearGradient id="trackSurfaceFirm" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#7F2A2A" />
+              <stop offset="35%" stop-color="#581C1C" />
+              <stop offset="100%" stop-color="#1E1014" />
+            </linearGradient>
+
+            <linearGradient id="trackSurfaceTokyo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#B93B3B" />
+              <stop offset="30%" stop-color="#7B2229" />
+              <stop offset="100%" stop-color="#221018" />
+            </linearGradient>
+
+            <linearGradient id="javMetal" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#94A3B8" />
+              <stop offset="50%" stop-color="#F8FAFC" />
+              <stop offset="100%" stop-color="#F5B841" />
+            </linearGradient>
+
+            <linearGradient id="bowGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F5B841" stop-opacity="0.15" />
+              <stop offset="50%" stop-color="#F5B841" stop-opacity="0.85" />
+              <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.3" />
+            </linearGradient>
+
+            <marker id="arrowGold" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#F5B841" />
+            </marker>
+            <marker id="arrowCyan" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#38BDF8" />
+            </marker>
+            <marker id="arrowRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#F43F5E" />
+            </marker>
+          </defs>
+
+          <rect x="0" y="0" width="960" height="440" fill="url(#bgGrad)" />
+          <g id="gridLayer" opacity="0.22"></g>
+          <!-- Smooth Tracking Camera World Layer -->
+          <g id="worldCamera">
+            <g id="trajectoryLayer"></g>
+            <g id="trackLayer"></g>
+            <g id="ghostLayer"></g>
+            <g id="athleteLayer"></g>
+            <g id="kineticLayer"></g>
+            <g id="bowLayer"></g>
+            <g id="vectorsLayer"></g>
+            <g id="effectsLayer"></g>
+          </g>
+          <!-- Screen-Space Legend & Comparison Pill Layer -->
+          <g id="screenHudLayer"></g>
+        </svg>
+      </div>
+
+      <!-- Slip Alert Strip (cleanly below the track) -->
+      <div class="slip-alert" id="slipAlert" hidden>
+        <span class="slip-pulse"></span>
+        <span><strong>FOOT SLIPPED ON SOFT TRACK:</strong> Just like car tires skidding on a slippery road in Phase 5, the front foot slides forward on the bouncy Tokyo rubber—so stopping force leaks into the ground instead of whipping the javelin upward.</span>
+      </div>
+
+      <!-- Live Leg-by-Leg Explainer Strip -->
+      <div class="leg-explainer-bar">
+        <div class="leg-box">
+          <span class="leg-tag cyan">BACK LEG (RIGHT LEG)</span>
+          <span class="leg-text" id="backLegStatus">Pushes hard into the track, driving the hips forward to coil the torso.</span>
+        </div>
+        <div class="leg-divider"></div>
+        <div class="leg-box">
+          <span class="leg-tag gold">FRONT BLOCK LEG (LEFT LEG)</span>
+          <span class="leg-text" id="frontLegStatus">Locks nearly straight like a car brake, stopping forward motion and catapulting speed upward.</span>
+        </div>
+      </div>
+
+      <!-- Playback & Scrubber Controls (Plain English, Synced 1-to-1 With Phases 1-6) -->
+      <div class="scrubber-deck">
+        <div class="playback-row">
+          <div class="play-controls">
+            <button class="icon-btn" id="btnStepBack" title="Step Backward (Left Arrow)" aria-label="Step Backward">⟨</button>
+            <button class="play-btn" id="btnPlay" title="Play / Pause (Space)" aria-label="Play or Pause">
+              <span id="playIcon">▶</span>
+              <span id="playLabel">Play</span>
+            </button>
+            <button class="icon-btn" id="btnStepFwd" title="Step Forward (Right Arrow)" aria-label="Step Forward">⟩</button>
+
+            <div class="play-scope-pills" role="group" aria-label="Animation Scope">
+              <button class="scope-pill active" id="btnScopeFull" data-scope="full">Full Throw</button>
+              <button class="scope-pill" id="btnScopePhase" data-scope="phase">This Phase Only</button>
+            </div>
+
+            <div class="speed-pills" role="group" aria-label="Playback Speed">
+              <button class="speed-pill" data-speed="0.15">Super Slow</button>
+              <button class="speed-pill active" data-speed="0.35">Slow</button>
+              <button class="speed-pill" data-speed="0.75">Medium</button>
+              <button class="speed-pill" data-speed="1">Real Speed</button>
+            </div>
+          </div>
+
+          <!-- Visual Layer Toggles (No Jargon!) -->
+          <div class="overlay-toggles">
+            <label class="toggle-chip">
+              <input type="checkbox" id="toggleKinetic" checked />
+              <span class="chip-box cyan-chip"></span> Speed Transfer Path
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="toggleVectors" checked />
+              <span class="chip-box red-chip"></span> Push &amp; Brake Arrows
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="toggleBow" checked />
+              <span class="chip-box gold-chip"></span> Body Bow Stretch
+            </label>
+            <label class="toggle-chip">
+              <input type="checkbox" id="toggleGhost" />
+              <span class="chip-box ghost-chip"></span> Compare Both Throwers
+            </label>
+          </div>
+        </div>
+
+        <!-- Timeline Slider with Active Phase Range Highlight -->
+        <div class="timeline-wrap">
+          <div class="timeline-track-box">
+            <div class="phase-range-highlight" id="phaseRangeHighlight"></div>
+            <input type="range" id="timelineSlider" min="0" max="1000" value="730" class="timeline-slider" aria-label="Throw Timeline Scrubber" />
+          </div>
+          <div class="phase-markers" id="phaseMarkers">
+            <button class="phase-mark" data-phase="1" data-t="0.00"><span>1</span> Run-Up</button>
+            <button class="phase-mark" data-phase="2" data-t="0.25"><span>2</span> Pull Spear Back</button>
+            <button class="phase-mark" data-phase="3" data-t="0.39"><span>3</span> Crossovers</button>
+            <button class="phase-mark" data-phase="4" data-t="0.56"><span>4</span> Back Leg Push</button>
+            <button class="phase-mark" data-phase="5" data-t="0.69"><span>5</span> Block &amp; Whip</button>
+            <button class="phase-mark" data-phase="6" data-t="0.88"><span>6</span> Stop &amp; Recover</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plain-English Speed Cascade Chart -->
+      <div class="velocity-panel">
+        <div class="velocity-header">
+          <div>
+            <h4>How Speed Cascades Through the Body (The Whip Effect)</h4>
+            <p class="velocity-sub">Measured in kilometers per hour (km/h). Notice how each body part peaks and slows down right as the next part rockets faster—turning a 27 km/h run into a 105+ km/h launch. Click or drag anywhere on the chart to scrub.</p>
+          </div>
+          <div class="velocity-legend">
+            <span><i class="leg-dot" style="background:#94A3B8"></i> Hips</span>
+            <span><i class="leg-dot" style="background:#A78BFA"></i> Shoulder</span>
+            <span><i class="leg-dot" style="background:#38BDF8"></i> Elbow</span>
+            <span><i class="leg-dot" style="background:#F5B841"></i> Javelin</span>
+          </div>
+        </div>
+        <svg id="velocityChart" viewBox="0 0 920 160" preserveAspectRatio="xMidYMid meet" aria-label="How speed cascades through the body"></svg>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 3: THE REVEAL — JOHANNES VETTER VS. NEERAJ CHOPRA
+       ====================================================================== -->
+  <main class="essay" id="neeraj-vs-vetter">
+
+    <!-- Part A: Why Vetter Struggled in Tokyo -->
+    <article class="chapter">
+      <div class="chapter-num">03 · SOLVING THE TOKYO 2021 MYSTERY</div>
+      <h2>Why Tokyo's Soft Track Broke Johannes Vetter</h2>
+      <p>
+        Now everything comes together. Remember what happened in Phase 5 when we switched the car to a slippery surface?
+        That is almost literally what happened inside Japan National Stadium on August 7, 2021.
+      </p>
+      <p>
+        Heading into Tokyo, Germany's <strong>Johannes Vetter</strong> looked untouchable.
+        He already owned the second-longest throw of all time (<strong>97.76 meters</strong>) and had casually cleared 90 meters seven times earlier that year.
+      </p>
+      <p>
+        But Tokyo's Olympic stadium used a special bouncy rubber track (a <em>Mondo</em> track) built to return extra spring to runners—which helped sprinters shatter records all week.
+        For a javelin thrower, however, springy rubber can feel dangerously soft underfoot. Sprinters push <em>down and back</em> to bounce off the track; a javelin thrower jams their front spike <em>forward and down</em> at a sharp angle, needing a rock-solid floor that will not budge.
+      </p>
+
+      <div class="pull-quote">
+        <blockquote>
+          "Imagine driving a heavier, faster sports car onto a slightly wet road and slamming the brakes as hard as possible. The tires lose grip and skid—and the catapult effect vanishes."
+        </blockquote>
+      </div>
+
+      <p>
+        That is the exact trap Johannes Vetter ran into. His technique is the ultimate <strong>Hard-Stop Power</strong> model:
+        at around <strong>100 kilograms</strong> and charging down the runway near <strong>30 kilometers per hour</strong>, Vetter's throw relies on an extraordinarily violent, abrupt stop on his front leg—like hitting a concrete wall—followed by massive upper-body strength.
+        On a firm, hard track, that concrete-wall stop produces terrifying 95-meter throws.
+      </p>
+      <p>
+        On Tokyo's softer, springy rubber, his front spike demanded more sideways grip than the surface could hold.
+        His planting foot kept <strong>slipping</strong>. Once the front foot slides even five or six centimeters, three things break immediately:
+        the knee bends to protect the joint, the rigid lever collapses, and the upper body loses its timing. Vetter slipped, fouled, threw just <strong>82.52 meters</strong>, and missed the top-eight final cut completely.
+      </p>
+
+      <div class="inline-action">
+        <button class="btn-crimson" data-preset="vetterSlip">⚡ Watch Vetter Slip on the Tokyo Track ↑</button>
+        <button class="btn-outline" data-preset="vetterFirm">Compare Vetter on a Firm Track ↑</button>
+      </div>
+    </article>
+
+    <!-- Part B: What Makes Neeraj Chopra So Special -->
+    <article class="chapter">
+      <div class="chapter-num">04 · THE ALL-CONDITIONS CHAMPION</div>
+      <h2>What Makes Neeraj Chopra So Special—and Why He Thrives Anywhere</h2>
+      <p>
+        So why did <strong>Neeraj Chopra</strong> step onto the exact same soft Tokyo track, open with <strong>87.03 meters</strong>, and seal India's historic first athletics Olympic gold with <strong>87.58 meters</strong>—looking completely effortless?
+      </p>
+      <p>
+        Because Neeraj and his biomechanics coach, Dr. Klaus Bartonietz, built a technique powered by <strong>elasticity, rhythm, and efficiency</strong> rather than pure brute stopping force.
+        Here are the four qualities inside his technique that allow him to deliver his best in any stadium and any weather:
+      </p>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-num">01 · THE DRAWN BOW (DHANUSH)</div>
+          <h3>Elastic Recoil Instead of Brute Force</h3>
+          <p>
+            Coach Dr. Bartonietz famously compares Neeraj to a <em>dhanush</em> (bow) and the javelin to the arrow.
+            Neeraj possesses gymnast-like flexibility across his spine, chest, and shoulders. When his front foot lands, his body bends backward into a deep, stretched C-curve—storing tremendous elastic energy in his core and chest muscles before snapping forward like a giant rubber band. Because so much speed comes from this whip-like stretch, he does not depend solely on a bone-jarring stomp.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-num">02 · RHYTHM OVER RAW SPEED</div>
+          <h3>Controlled Run-Up Means Safer Footing</h3>
+          <p>
+            Neeraj is quick down the runway (around 27 kilometers per hour), yet every stride stays smooth and balanced—he never outruns his own front leg.
+            Paired with a leaner, roughly <strong>86-kilogram</strong> frame, his plant creates crisp braking force <em>without</em> ripping past the grip limit of soft, bouncy, or rain-slicked tracks. Where heavier power throwers skid, Neeraj's foot sticks cleanly.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-num">03 · LONG PULL &amp; CLEAN LAUNCH</div>
+          <h3>Squeezing Maximum Meters Out of Every Throw</h3>
+          <p>
+            Neeraj keeps his throwing arm stretched straight and delayed far behind his hips until the very last split-second.
+            That gives him a longer path to accelerate the spear smoothly and helps him launch the javelin pointed cleanly along its flight direction—cutting down mid-air wobble and air drag so the spear glides farther without needing raw muscular strain.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-num">04 · CHAMPIONSHIP RELIABILITY</div>
+          <h3>Built for Real-World Conditions, Not Just Perfect Days</h3>
+          <p>
+            Major Olympic and World Championship finals rarely offer ideal conditions—athletes face unfamiliar track rubber, sweltering humidity, sudden rain, swirling wind, and enormous pressure.
+            Neeraj's fluid, elastic technique carries a much wider safety margin across surfaces. That is why he doesn't just peak once—he delivers 87 to 89+ meters over and over again when medals are on the line (Tokyo Gold, World Championships Silver &amp; Gold, Paris Silver).
+          </p>
+        </div>
+      </div>
+
+      <!-- Complete Side-by-Side Comparison Table -->
+      <div class="comparison-wrap">
+        <div class="comparison-header">
+          <div>
+            <h3>Complete Side-by-Side Comparison: Vetter vs. Neeraj</h3>
+            <p class="comp-sub">Two completely different engineering solutions to the same physics puzzle.</p>
+          </div>
+          <button class="jump-btn" data-preset="compareGhost">Overlay Both Throwers in the Lab ↑</button>
+        </div>
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Johannes Vetter <span class="th-sub">Hard-Stop Power Style</span></th>
+              <th>Neeraj Chopra <span class="th-sub gold">Elastic Bow Style</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Body Build &amp; Run-Up</td>
+              <td>Heavier (~100 kilograms) charging at blistering speed (~30 km/h)</td>
+              <td>Leaner (~86 kilograms) gliding with smooth, controlled speed (~27 km/h)</td>
+            </tr>
+            <tr>
+              <td>Main Source of Throw Speed</td>
+              <td>Violent, sudden front-leg stop paired with immense upper-body muscle power</td>
+              <td>Extreme spine &amp; shoulder flexibility creating a deep elastic bow whip</td>
+            </tr>
+            <tr>
+              <td>What Happens at the Front Foot</td>
+              <td>Massive horizontal braking stress—needs a rock-hard, unyielding track</td>
+              <td>Balanced, crisp plant—stays safely within the grip limit of most tracks</td>
+            </tr>
+            <tr>
+              <td>On a Firm, Hard Track</td>
+              <td>Unstoppable peak ceiling (94 to 97+ meters when timing locks in)</td>
+              <td>Consistently elite (88 to 90 meters with low injury stress)</td>
+            </tr>
+            <tr>
+              <td>On a Soft or Wet Track</td>
+              <td>High risk—a small foot slide breaks the lever and collapses the throw</td>
+              <td>Highly adaptable—elastic timing absorbs surface imperfections smoothly</td>
+            </tr>
+            <tr>
+              <td>Tokyo 2021 Olympic Final</td>
+              <td class="crimson-text">82.52 meters (9th place · Slipped &amp; fouled)</td>
+              <td class="gold-text">87.58 meters (1st place · Olympic Gold)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- Closing Footer -->
+    <footer class="essay-footer">
+      <div class="footer-box">
+        <p class="footer-kicker">THE BIG TAKEAWAY</p>
+        <h3>Brute power sets records on perfect days. Clean, adaptable physics wins Olympic gold on any day.</h3>
+        <p>
+          Head back up to the interactive throw lab, switch on <strong>Compare Both Throwers</strong>, and slide <strong>Track Grip Level</strong> from 100% down to 60%.
+          You will watch with your own eyes why Neeraj Chopra's bow-and-arrow mechanics are built to conquer any stadium in the world.
+        </p>
+        <div class="hero-cta-row">
+          <button class="btn-primary" data-preset="compareGhost">Compare Neeraj &amp; Vetter Side-by-Side ↑</button>
+          <a href="#phase-five" class="btn-outline">Replay the Phase 5 Car Analogy ↑</a>
+        </div>
+      </div>
+      <p class="footer-note">
+        Interactive prototype built for your javelin biomechanics blog. Motion curves and telemetry values are illustrative physics models aligned with Tokyo 2020 Olympic final mechanics.
+      </p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
